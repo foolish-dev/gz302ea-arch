@@ -1,0 +1,10 @@
+[package]
+name = "gz302ea-arch"
+version = "0.1.0"
+edition = "2021"
+description = "Install every driver, firmware, userspace binary and Armoury Crate for the ASUS ROG Flow Z13 (GZ302EA) on Arch Linux + niri"
+
+# Zero dependencies — shells out to pacman / an AUR helper / systemctl / sudo.
+
+[profile.release]
+opt-level = 2
